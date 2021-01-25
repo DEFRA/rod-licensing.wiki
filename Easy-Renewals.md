@@ -18,7 +18,7 @@ If the details are found, the angler is taken to the 'Check the licence details'
 
 
 ## Check your contact details
-The next screen is the 'Check you contact details' page. It asks the angler to confirm their details. They can be updated if they have been changed.
+The next screen is the 'Check your contact details' page. It asks the angler to confirm their details. They can be updated if they have been changed.
 
 ## Conditions, payment and confirmation
 The angler is then shown the licence conditions page. They can then proceed to payment and get a confirmation.

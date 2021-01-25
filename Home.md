@@ -1,1 +1,3 @@
-Welcome to the rod-licensing wiki!
+Rod Licencing Wiki
+
+[Easy Renewals](Easy-Renewals.md)
