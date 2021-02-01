@@ -1,3 +1,3 @@
-# Rod Licencing Wiki
+# Rod Licensing Wiki
 
 [Easy Renewals](Easy-Renewals)
