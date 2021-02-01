@@ -1,3 +1,3 @@
 # Rod Licencing Wiki
 
-[Easy Renewals](Easy-Renewals.md)
+[Easy Renewals](Easy-Renewals)

@@ -4,7 +4,7 @@ Easy Renewals is a process which allows an angler to renew their licence quickly
 # Flow
 
 ## Start
-To enter the easy renewals flow, in the GAFL web app, the angler can hit `/renew/{referenceNumber}` the referenceNumber being the last 6 digits of their licence number. This redirects to `/buy/renew/identify`. When landing on this page the andgler is asked to confirm your date of birth and postcode. If their details are not found, an error on this page will be shown.
+To enter the easy renewals flow, in the GAFL web app, the angler can hit `/renew/{referenceNumber}` the referenceNumber being the last 6 digits of their licence number. This redirects to `/buy/renew/identify`. Or you can navigate directly to `/buy/renew/identify` which will not populate the licence number. When landing on this page the angler is asked to confirm your date of birth and postcode. If their details are not found, an error on this page will be shown.
 
 [[images/easy-renewals/easy-renewals-start.png]]
 
