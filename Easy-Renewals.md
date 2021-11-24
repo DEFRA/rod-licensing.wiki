@@ -1,10 +1,10 @@
 # Introduction
-Easy Renewals is a process which allows an angler to renew their licence quickly
+Easy Renewals is a process which allows an angler to renew their licence quickly. They are informed that their licence will be expiring via an email or letter which is initiated from the Dynamics CRM.
 
 # Flow
 
 ## Start
-To enter the easy renewals flow, in the GAFL web app, the angler can hit `/renew/{referenceNumber}` the referenceNumber being the last 6 digits of their licence number. This redirects to `/buy/renew/identify`. Or you can navigate directly to `/buy/renew/identify` which will not populate the licence number. When landing on this page the angler is asked to confirm your date of birth and postcode. If their details are not found, an error on this page will be shown.
+To enter the easy renewals flow, in the GAFL web app, the angler can hit `/renew/{referenceNumber}` the referenceNumber being the last 6 digits of their licence number. This redirects to `/buy/renew/identify` and prepopulates the licence number on the screen. Alternatively, you can navigate directly to `/buy/renew/identify` or `/renew` which will not populate the licence number. When landing on this page the angler is asked to confirm their date of birth and postcode. If their details are not found, an error on this page will be shown.
 
 [[images/easy-renewals/easy-renewals-start.png]]
 
@@ -19,6 +19,9 @@ If the details are found, the angler is taken to the 'Check the licence details'
 
 ## Check your contact details
 The next screen is the 'Check your contact details' page. It asks the angler to confirm their details. They can be updated if they have been changed.
+
+## Digital licence
+Some new screens have been added for digital licence. If a user has not already opted for a digital licence, they will be asked if they would like to go paperless. If the user opts to get an email or text confirmation, if we have their email or phone number, we will prepopulate these fields.
 
 ## Conditions, payment and confirmation
 The angler is then shown the licence conditions page. They can then proceed to payment and get a confirmation.
