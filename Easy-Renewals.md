@@ -24,4 +24,4 @@ The next screen is the 'Check your contact details' page. It asks the angler to 
 Some new screens have been added for digital licence. If a user has not already opted for a digital licence, they will be asked if they would like to go paperless. If the user opts to get an email or text confirmation, if we have their email or phone number, we will prepopulate these fields.
 
 ## Conditions, payment and confirmation
-The angler is then shown the licence conditions page. They can then proceed to payment and get a confirmation.
+The angler is then shown the licence conditions page. They can then proceed to payment and get a confirmation. If a licence has been purchased using the easy renewals flow, the flag called defra_renewal is set to true on the permission.
