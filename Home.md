@@ -1,3 +1,3 @@
 # Rod Licensing Wiki
 
-[Easy Renewals](Easy-Renewals)
+All documentation has been moved to confluence.
